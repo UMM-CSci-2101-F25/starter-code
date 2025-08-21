@@ -26,9 +26,9 @@ public class TestExample {
     logger.info("Hello - this is a logged message from a test");
 
     // You can print things to the terminal or debug console
-    System.out.println("Howdy - this cam from a System.out.println in a test");
+    System.out.println("Howdy - this came from a System.out.println in a test");
 
-    // Make sure that you actually test something in your tst... use assertions for that
+    // Make sure that you actually test something in your test... use assertions for that
     assertNotEquals("expected", "actual");
   }
   
